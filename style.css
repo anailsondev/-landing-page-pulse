@@ -151,41 +151,50 @@ body{
 }
 
 /* =================================
-   7. TABLET - ATÉ 768PX
+   7. TABLET - ATÉ 1024PX
 ================================= */
 
 
-@media  (max-width: 768px) {
+@media  (max-width: 1024px) {
     #cabecalho{
         padding: 0 32px;
     }
 
 
     .secao{
-        height: 453px;
-        padding: 64px 32px;
+        min-height: 453px;
+        height: auto;
+        padding: clamp(32px, 6vw, 64px) clamp(24px, 4vw, 32px);
+        gap: clamp(20px, 3vw, 32px);
     }
     .fone{
-        width: 348px;
-        height: 325px;
+        width: clamp(220px, 38vw, 348px);
+        max-width: 42%;
+        height: auto;
         border-radius: 18px;
+        flex-shrink: 1;
     }
 
     .titulo{
-        font-size: 48px;
-        line-height: 51px;
-        letter-spacing: -2.7px;
-        white-space: nowrap;
-        margin-bottom: 16px;
+        font-size: clamp(40px, 5.85vw, 48px);
+        line-height: 1.06;
+        letter-spacing: -0.055em;
+        white-space: normal;
+        margin:0 16px 16px 0;
+    }
+
+    .apresentacao{
+        flex: 1 1 0;
+        min-width: 0;
     }
 
 
     .apresentacao > p{
-        font-size: 17px;
-        line-height: 26px;
+        font-size: clamp(15px, 1.7vw, 17px);
+        line-height: 1.5;
         letter-spacing: -0.1px;
-        margin: 0 32px 8px 0;
-        white-space: nowrap;
+        margin: 0 0 12px;
+        white-space: normal;
     }
 
     .quebra-tablet{
@@ -222,29 +231,31 @@ body{
 
 
 /* =================================
-   8. MOBILE - ATÉ 390PX
+   8. MOBILE - ATÉ 600PX
 ================================= */
 
 
 
-@media  (max-width: 390px) {
+@media  (max-width: 600px) {
     #cabecalho{
         height: 64px;
         padding: 0px 24px;
     }
 
     .secao{
-        height: 700px;
+        min-height: 700px;
+        height: auto;
         display: flex;
         flex-direction: column;
         justify-content: center;
         align-items: center;
-        gap: 32px;
+        gap: 20px;
         padding: 40px 24px 32px;
     }
 
     .fone{
         width: min(342px, 100%);
+        max-width: 100%;
         height: auto;
         border-radius: 16px;
     }
@@ -256,6 +267,7 @@ body{
         flex-direction: column;
         align-items: center;
         gap: 10px;
+        flex: 0 0 auto;
     }
 
     .apresentacao > p{
