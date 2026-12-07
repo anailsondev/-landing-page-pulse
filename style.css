@@ -1,0 +1,308 @@
+
+/* =================================
+   1. FONTE E CONFIGURAÇÕES GERAIS
+================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #fbfaf7;
+    font-family: 'Inter', sans-serif;
+
+
+}
+
+/* =================================
+   2. CABEÇALHO
+================================= */
+
+#cabecalho{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 104px;
+    height: 96px;
+}
+
+.logo{
+    width:118px;  
+    height:auto;                               
+}
+
+.menu{
+    display: flex;
+    gap: 36px;
+    
+}
+
+.menu a {
+  text-decoration: none;
+  color: #12141b;
+  font-weight: 600;
+
+
+   
+}
+
+/* =================================
+   3. ELEMENTOS REUTILIZÁVEIS
+================================= */
+
+.seta{
+    width: 20px;
+    height: 20px; 
+    object-fit: contain;
+    
+}
+
+.destaque{
+  color: #1948d9;
+
+}
+
+/* =================================
+   4. SEÇÃO PRINCIPAL - DESKTOP
+================================= */
+
+.secao{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 688px;
+    padding: 0 104px;
+
+}
+
+.apresentacao > p{
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 31px;
+    letter-spacing: -0.15px;
+    margin-bottom: 32px;
+    color: #535864;
+
+}
+
+.apresentacao > a{
+    background-color: #1948d9;
+    color: #fbfaf7;
+    text-decoration: none;
+    padding: 16px 22px;
+    border-radius: 10px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.fone{
+    width: min(500px, 50%);
+    max-width: 100%;
+    height: auto;
+    border-radius: 20px;
+    object-fit: contain;
+}
+
+.titulo{
+     font-size: 72px;
+     font-weight: bold;
+     line-height: 76px;
+     letter-spacing: -0.4px;
+     white-space: nowrap;
+     margin-right: 32px;
+     margin-top: 21px;
+   
+
+}
+
+/* =================================
+   5. RODAPÉ - DESKTOP
+================================= */
+
+.rodape{
+    width:100%;
+    height: 80px;
+    padding: 0 104px;
+    display: flex;
+    align-items: center;
+}
+
+.rodape > p{
+      font-size: 14px;
+      font-weight: 400;
+      line-height: 22px;
+      letter-spacing: 0px;
+      color: #535864;
+
+}
+
+/* =================================
+   6. QUEBRAS DE LINHA
+================================= */
+
+.quebra-tablet{
+      display: none;
+}
+
+/* =================================
+   7. TABLET - ATÉ 768PX
+================================= */
+
+
+@media  (max-width: 768px) {
+    #cabecalho{
+        padding: 0 32px;
+    }
+
+
+    .secao{
+        height: 453px;
+        padding: 64px 32px;
+    }
+    .fone{
+        width: 348px;
+        height: 325px;
+        border-radius: 18px;
+    }
+
+    .titulo{
+        font-size: 48px;
+        line-height: 51px;
+        letter-spacing: -2.7px;
+        white-space: nowrap;
+        margin-bottom: 16px;
+    }
+
+
+    .apresentacao > p{
+        font-size: 17px;
+        line-height: 26px;
+        letter-spacing: -0.1px;
+        margin: 0 32px 8px 0;
+        white-space: nowrap;
+    }
+
+    .quebra-tablet{
+       display: inline;
+    }
+
+    .quebra-desktop{
+        display: none;
+    }
+
+    .apresentacao > a{
+        width: 191px;
+        height: 48px;
+        padding: 13px 20px;
+        border-radius: 10px;
+        font-weight: 600;
+        font-size: 15px;
+        line-height: 22px;
+        letter-spacing: 0px;
+        margin: 0;
+    }
+
+    .rodape{
+        padding: 0 32px;
+    }
+    .rodape > p{
+        font-weight: 400;
+        line-height: 20px;
+        font-size: 13px;
+        letter-spacing: 0px;
+    }
+    
+}
+
+
+/* =================================
+   8. MOBILE - ATÉ 390PX
+================================= */
+
+
+
+@media  (max-width: 390px) {
+    #cabecalho{
+        height: 64px;
+        padding: 0px 24px;
+    }
+
+    .secao{
+        height: 700px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 32px;
+        padding: 40px 24px 32px;
+    }
+
+    .fone{
+        width: min(342px, 100%);
+        height: auto;
+        border-radius: 16px;
+    }
+    .apresentacao{
+        width: 100%;
+        max-width: 342px;
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .apresentacao > p{
+        font-size: 16px;
+        line-height: 24px;
+        letter-spacing: -0.1px;
+        width: min(310px, 100%);
+        margin: 0 auto;
+        white-space: normal;
+    }
+
+    .titulo{
+        max-width: 100%;
+        white-space: normal;
+        font-size: 44px;
+        line-height: 46px;
+        letter-spacing: -2.55px;
+        margin: 0;
+
+    }
+
+    .apresentacao > a{
+        width: 206px;
+        height: 52px;
+        padding: 14px 22px;
+        border-radius: 10px;
+        justify-content: center;
+        align-items: center;
+        margin: 0;
+
+    }
+
+    .rodape{
+        justify-content: center;
+    }
+
+
+    .rodape > p{
+        font-size: 13px;
+        font-weight: 400;
+        line-height: 20px;
+        letter-spacing: 0;
+        text-align: center;
+    }
+
+   
+
+    
+}
+
